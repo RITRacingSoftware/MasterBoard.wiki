@@ -1,0 +1,25 @@
+h5. Masterboard Schematic Layout and 3D Layout: 
+
+____________________________________________
+*NAME*: Bryan Serian
+*ROLE*: Main Layout / Partial Design
+*RIT EMAIL*: bms4600@rit.edu
+*PERSONAL EMAIL*: bserious818@gmail.com
+*PERSONAL NUMBER*: 518-469-8130
+
+____________________________________________
+*NAME*: Sean Bonaventure 
+*ROLE*: Project Manager / Initial Schematic Designer
+*RIT EMAIL*: spb4464@rit.edu
+*PERSONAL EMAIL*: spb354@gmail.com
+*PERSONAL NUMBER*: 215-859-1884
+
+____________________________________________
+*NAME*: Paul Kelly
+*ROLE*: PCB Designer 
+*RIT EMAIL*: pjk2563@rit.edu
+*PERSONAL EMAIL*: pjk916@protonmail.com
+*PERSONAL NUMBER*: 484-949-5943
+
+___________________________________________
+
