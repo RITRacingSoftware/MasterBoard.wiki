@@ -1,4 +1,4 @@
-h5. Masterboard Schematic Layout and 3D Layout: 
+h5. Schematic Design / Layout and 3D Layout: 
 
 ____________________________________________
 *NAME*: Bryan Serian
