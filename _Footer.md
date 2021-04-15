@@ -1,0 +1,1 @@
+Welcome to the RIT FSAE 2021 BMS Master Board WIKI. 
