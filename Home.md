@@ -1,1 +1,2 @@
-Welcome to the MasterBoard wiki!
+**2021 RIT FSAE Master Board Git**
+
